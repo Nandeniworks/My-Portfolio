@@ -1,6 +1,6 @@
-# Nandeni's Blog 💻✨
+# Nandeni's Porfolio 💻✨
 
-Nandeni's Blog is a responsive personal portfolio-style webpage designed to showcase personal information, hobbies, academic background, and interests with a modern glassmorphism UI and a video background.
+Nandeni's Portfolio is a responsive personal portfolio-style webpage designed to showcase personal information, hobbies, academic background, and interests with a modern glassmorphism UI and a video background.
 
 ---
 
@@ -34,8 +34,8 @@ To view this project locally:
 3. Open `index.html` in your web browser
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/Nandeniworks/My-Portfolio
+cd My-Porfolio
 ```
 
 ---
